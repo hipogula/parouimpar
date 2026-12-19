@@ -10,8 +10,8 @@
 
 ### Manual (build)
 
-Primeiro, instale Maven, depois rode esses passos (na v1.1.0 vai ter ./mvnw para você não instalar ele toda hora):
+Rode esses passos no seu terminal:
 
-    mvn clean package
+    ./mvnw clean package
 
 E seu jar estará em `target/parouimpar-*.jar`.
